@@ -353,7 +353,10 @@ def chat():
     return jsonify({"reply": reply})
 
 
+# Initialize database when the application starts
+init_db()
+
+
 # START APPLICATION
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True, use_reloader=False)

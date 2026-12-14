@@ -61,4 +61,4 @@ Python · Flask · SQLite · HTML5 · CSS3 · JavaScript · Git/GitHub
 
 ## Author
 
-Student project prototype — built to explore full-stack web development and developer-community tools.
+Prathula-Kasture-Student project prototype — built to explore full-stack web development and developer-community tools.

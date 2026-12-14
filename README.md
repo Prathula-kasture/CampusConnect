@@ -11,6 +11,10 @@ A responsive student tech-community web app prototype built with **Python, Flask
 - Ask the Campus Guide demo FAQ assistant common questions.
 - Responsive layout for desktop and mobile screens.
 
+## 🌐 Live Demo
+
+**Explore CampusConnect:** https://campusconnect-npl7.onrender.com/
+
 ## Run locally
 
 1. Install Python 3.10 or newer.
